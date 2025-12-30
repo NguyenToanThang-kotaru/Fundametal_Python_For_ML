@@ -47,5 +47,10 @@ X = np.array([
 #================== LEVEL 4 – HIỂU THẬT SỰ (RẤT QUAN TRỌNG)
 
 #Chuẩn hoá từng cột (KHÔNG DÙNG LOOP)
-X = (X - X.mean(axis=0)) / X.std(axis=0)
-print((X - X.mean(axis=0)) / X.std(axis=0))
+Mean = X.mean(axis=0)
+std  = X.std(axis=0)
+Target = (X-Mean)/std
+# X_std = (X - X.mean(axis=0)) / X.std(axis=0)
+
+print(Target)
+# print(X)
