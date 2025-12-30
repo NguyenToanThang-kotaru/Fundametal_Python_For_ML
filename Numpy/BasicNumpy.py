@@ -26,7 +26,7 @@ a = np.array([1,2,3,4,5,6,7])
 # print(a[0:2])
 
 x = np.array([[1,2],[3,4]])
-print(x[1:][0])
+# print(x[0:,1:])
 
 
 # --------------------------------------------------------------------
@@ -70,7 +70,13 @@ max  = np.max(x,axis=1)
 # Preparing for pytorch
 np.random.seed(3)
 y= np.random.randn(3,3)
-np.random.seed(4)
-x= np.random.randn(3,3)
 # print(x)
-# print(y)
+print(y)
+
+# --------------------------------------------------------------------
+# Numpy -> pytorch
+import torch
+
+a = np.array([1,2,3])
+b = torch.from_numpy(a)
+# print(b)
